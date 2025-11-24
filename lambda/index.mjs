@@ -156,7 +156,7 @@ async function processAllData(client, preprocessed) {
       allSubbrands.rows.forEach(r => {
         maps.subbrand.set(`${r.vendor_id}:${r.slug}`, r.id);
       });
-      
+         
       console.log(`✅ ${maps.subbrand.size} subbrands processed`);
     }
   }
